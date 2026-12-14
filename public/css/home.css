@@ -1,0 +1,637 @@
+:root {
+    --navy: #102b50;
+    --navy-dark: #0b203e;
+    --gold: #d5ad49;
+    --cream: #faf8f3;
+    --white: #ffffff;
+    --text: #172c4b;
+    --muted: #758092;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    overflow-x: hidden;
+}
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.navbar {
+    width: 100%;
+    height: 82px;
+    background: #102b50;
+    border-bottom: 2px solid #d5ad49;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-container {
+    width: 88%;
+    max-width: 1500px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO DAN IDENTITAS */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo {
+    width: 60px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand-text h3 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+}
+
+.brand-text p {
+    color: #e5c76d;
+    font-size: 13px;
+    margin-top: 2px;
+}
+
+/* MENU NAVIGASI */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+.nav-menu a {
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 500;
+    padding: 12px 0;
+    transition: .3s;
+}
+
+.nav-menu a:hover {
+    color: #e5c76d;
+}
+
+.nav-menu a.active {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.nav-menu a.active::after {
+    content: "";
+    position: absolute;
+    width: 48px;
+    height: 4px;
+    background: #d5ad49;
+    border-radius: 5px;
+    bottom: -7px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* TOMBOL MASUK */
+
+.navbar-container > .btn-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 27px;
+    background: #d5ad49;
+    color: #102b50;
+    border-radius: 12px;
+    border: none;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.navbar-container > .btn-login:hover {
+    background: #e7c765;
+    color: #102b50;
+    transform: translateY(-2px);
+}
+
+.navbar-container > .btn-login i {
+    color: #102b50;
+    font-size: 17px;
+}
+
+.navbar-container > .btn-login span {
+    color: #102b50;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero {
+    background: var(--cream);
+    padding: 70px 0 65px;
+}
+
+.hero-container {
+    width: 88%;
+    max-width: 1500px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+
+    align-items: center;
+    gap: 55px;
+}
+
+
+/* HERO TEXT */
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-label {
+    color: #b18a32;
+
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: .7px;
+    line-height: 1.5;
+
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--navy);
+
+    font-size: clamp(42px, 4.2vw, 68px);
+    font-weight: 600;
+    line-height: 1.13;
+
+    margin-bottom: 35px;
+}
+
+
+/* SEARCH BOX */
+
+.search-box {
+    width: 100%;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,.04);
+}
+
+.search-box i {
+    color: #858b93;
+    font-size: 22px;
+    padding: 0 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+}
+
+.search-box input::placeholder {
+    color: #858585;
+}
+
+.search-box button {
+    height: 100%;
+    padding: 0 38px;
+
+    border: none;
+    background: var(--navy);
+    color: white;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-box button:hover {
+    background: #244a77;
+}
+
+
+/* =====================================
+   4. HERO IMAGE
+===================================== */
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+}
+
+.hero-image img {
+    display: block;
+
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 440px;
+
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.image-decoration {
+    position: absolute;
+
+    width: 230px;
+    height: 310px;
+
+    top: -34px;
+    right: -20px;
+
+    background: #e8c45d;
+    border-radius: 28px;
+
+    z-index: 0;
+}
+
+
+/* =====================================
+   5. INFORMATION CARDS
+===================================== */
+
+.information {
+    background: var(--cream);
+    padding: 5px 0 65px;
+}
+
+.information-container {
+    width: 88%;
+    max-width: 1500px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.info-card {
+    min-height: 135px;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 16px;
+
+    padding: 25px 28px;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,.05);
+
+    transition: .3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* ICON */
+
+.info-icon {
+    width: 65px;
+    min-width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--gold);
+    font-size: 40px;
+}
+
+
+/* TEXT CARD */
+
+.info-text h3 {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 7px;
+}
+
+.info-text p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   6. RESPONSIVE TABLET
+===================================== */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        height: 90px;
+    }
+
+    .navbar-container {
+        width: 92%;
+    }
+
+    .logo {
+        width: 52px;
+        height: 58px;
+    }
+
+    .brand-text h3 {
+        font-size: 15px;
+    }
+
+    .brand-text p {
+        font-size: 13px;
+    }
+
+    .nav-menu {
+        gap: 25px;
+    }
+
+    .nav-menu a {
+        font-size: 16px;
+    }
+
+    .btn-login {
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+
+    .hero-container {
+        width: 92%;
+        gap: 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-label {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .search-box {
+        height: 60px;
+    }
+
+    .search-box input {
+        font-size: 13px;
+    }
+
+    .search-box button {
+        padding: 0 23px;
+        font-size: 15px;
+    }
+
+    .information-container {
+        width: 92%;
+        gap: 18px;
+    }
+
+    .info-card {
+        padding: 20px 15px;
+        gap: 12px;
+    }
+
+    .info-icon {
+        width: 45px;
+        min-width: 45px;
+        font-size: 30px;
+    }
+
+    .info-text h3 {
+        font-size: 14px;
+    }
+
+    .info-text p {
+        font-size: 12px;
+    }
+}
+
+
+/* =====================================
+   7. RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .navbar-container {
+        width: 92%;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .logo {
+        width: 45px;
+        height: 48px;
+    }
+
+    .brand-text h3 {
+        font-size: 13px;
+    }
+
+    .brand-text p {
+        font-size: 11px;
+    }
+
+    .btn-login {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .nav-menu a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-label {
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image img {
+        height: 300px;
+        border-radius: 20px;
+    }
+
+    .image-decoration {
+        width: 150px;
+        height: 190px;
+        right: -10px;
+        top: -15px;
+    }
+
+    .search-box {
+        height: 58px;
+    }
+
+    .search-box i {
+        font-size: 17px;
+        padding: 0 12px;
+    }
+
+    .search-box input {
+        font-size: 11px;
+    }
+
+    .search-box button {
+        padding: 0 17px;
+        font-size: 13px;
+    }
+
+    .information-container {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .info-card {
+        min-height: 100px;
+        padding: 18px 20px;
+    }
+
+    .info-icon {
+        width: 50px;
+        min-width: 50px;
+        font-size: 32px;
+    }
+
+    .info-text h3 {
+        font-size: 16px;
+    }
+
+    .info-text p {
+        font-size: 13px;
+    }
+}
+
+
+/* =====================================
+   8. SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+
+    .search-box input {
+        font-size: 10px;
+    }
+
+    .search-box button {
+        padding: 0 12px;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+}
+
+/* FOOTER */
+
+.catalog-footer {
+    background: #0b203e;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.catalog-footer p {
+    font-size: 12px;
+    color: #bdc8d6;
+}

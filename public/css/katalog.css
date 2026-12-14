@@ -1,0 +1,378 @@
+{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #faf8f3;
+    color: #26364a;
+}
+
+.catalog-container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER KATALOG */
+
+.catalog-header {
+    background: #faf8f3;
+    padding: 65px 0 45px;
+}
+
+.catalog-label {
+    color: #b18a32;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.catalog-header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #102b50;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.catalog-header p {
+    color: #758092;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* AREA KATALOG */
+
+.catalog-section {
+    padding: 15px 0 85px;
+}
+
+/* SEARCH */
+
+.catalog-search {
+    display: flex;
+    gap: 12px;
+    background: white;
+    padding: 12px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.03);
+}
+
+.search-input {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 12px;
+    padding: 0 12px;
+}
+
+.search-input i {
+    color: #929baa;
+    font-size: 17px;
+}
+
+.search-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    color: #26364a;
+}
+
+.category-filter select {
+    height: 100%;
+    min-width: 175px;
+    padding: 0 12px;
+    border: 1px solid #e8e8e8;
+    border-radius: 7px;
+    background: white;
+    color: #26364a;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.btn-search {
+    border: none;
+    background: #102b50;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn-search:hover {
+    background: #244a77;
+}
+
+
+/* JUDUL KOLEKSI */
+
+.catalog-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 55px 0 25px;
+}
+
+.catalog-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #102b50;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.catalog-heading p {
+    color: #758092;
+    font-size: 13px;
+}
+
+.book-count {
+    background: #f1e8d1;
+    color: #947329;
+    padding: 10px 17px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* GRID BUKU */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.book-card {
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(16,43,80,.08);
+    border-color: #e5d5a8;
+}
+
+
+/* COVER BUKU */
+
+.book-cover {
+    height: 175px;
+    background: #f1ead9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-cover i {
+    font-size: 55px;
+    color: #b18a32;
+}
+
+
+/* INFORMASI BUKU */
+
+.book-info {
+    padding: 22px;
+}
+
+.book-category {
+    display: inline-block;
+    background: #f7f1e2;
+    color: #a88731;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.book-info h3 {
+    color: #102b50;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 13px 0 9px;
+}
+
+.book-author {
+    color: #758092;
+    font-size: 12px;
+}
+
+.book-author i {
+    margin-right: 5px;
+}
+
+.book-details {
+    border-top: 1px solid #eeeeee;
+    border-bottom: 1px solid #eeeeee;
+    margin: 18px 0;
+    padding: 12px 0;
+}
+
+.book-details p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 11px;
+    color: #526174;
+    margin: 8px 0;
+}
+
+.book-details span {
+    color: #929baa;
+}
+
+
+/* STOK */
+
+.book-stock {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11px;
+}
+
+.book-stock strong {
+    color: #102b50;
+}
+
+.stock-available {
+    color: #268354;
+    font-weight: 600;
+}
+
+.stock-empty {
+    color: #c44c4c;
+    font-weight: 600;
+}
+
+
+/* KATALOG KOSONG */
+
+.empty-catalog {
+    grid-column: 1 / -1;
+    background: white;
+    padding: 65px 20px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #eeeeee;
+}
+
+.empty-catalog i {
+    color: #d5ad49;
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.empty-catalog h3 {
+    color: #102b50;
+    margin-bottom: 10px;
+}
+
+.empty-catalog p {
+    color: #758092;
+    font-size: 13px;
+}
+
+.empty-catalog a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #102b50;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* FOOTER */
+
+.catalog-footer {
+    background: #0b203e;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.catalog-footer p {
+    font-size: 12px;
+    color: #bdc8d6;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalog-search {
+        flex-wrap: wrap;
+    }
+
+    .search-input {
+        min-height: 42px;
+        flex-basis: 100%;
+    }
+
+    .category-filter {
+        flex: 1;
+    }
+
+    .category-filter select {
+        width: 100%;
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .catalog-container {
+        width: 92%;
+    }
+
+    .catalog-header {
+        padding: 45px 0 30px;
+    }
+
+    .catalog-header h1 {
+        font-size: 34px;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-heading h2 {
+        font-size: 23px;
+    }
+
+    .catalog-search {
+        gap: 8px;
+    }
+
+    .btn-search {
+        padding: 12px 20px;
+    }
+
+    .catalog-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
