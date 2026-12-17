@@ -18,68 +18,7 @@
 
 <div class="dashboard-wrapper">
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-
-        <div class="brand">
-            <img src="<?= base_url('img/logo-up.png') ?>" alt="Logo Universitas Pancasila">
-
-            <div>
-                <h3>Perpustakaan Teknik</h3>
-                <p>Universitas Pancasila</p>
-            </div>
-        </div>
-
-        <nav class="sidebar-menu">
-
-            <a href="<?= base_url('dashboard/admin') ?>" class="menu-item active">
-                <i class="fa-solid fa-house"></i>
-                <span>Dashboard</span>
-            </a>
-
-            <div class="menu-heading">
-                <i class="fa-solid fa-users"></i>
-                <span>Data Pengguna</span>
-                <i class="fa-solid fa-chevron-down arrow"></i>
-            </div>
-
-            <div class="submenu">
-                <a href="#">Anggota</a>
-                <a href="#">Petugas</a>
-            </div>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-book-open-reader"></i>
-                <span>Akun Pengguna</span>
-            </a>
-
-            <a href="#" class="menu-item">
-                <i class="fa-solid fa-file-shield"></i>
-                <span>Hak akses pengguna</span>
-            </a>
-
-            <div class="menu-heading">
-                <i class="fa-solid fa-right-left"></i>
-                <span>Monitoring</span>
-                <i class="fa-solid fa-chevron-down arrow"></i>
-            </div>
-
-            <div class="submenu">
-                <a href="#">Data Peminjaman</a>
-                <a href="#">Data Reservasi</a>
-                <a href="#">Data Jaminan</a>
-            </div>
-
-        </nav>
-
-        <div class="sidebar-bottom">
-            <a href="<?= base_url('logout') ?>">
-                <i class="fa-solid fa-right-from-bracket"></i>
-                Keluar
-            </a>
-        </div>
-
-    </aside>
+<?= $this->include('layouts/sidebar') ?>
 
 
     <!-- KONTEN UTAMA -->
@@ -277,6 +216,8 @@
     </main>
 
 </div>
+
+<script src="<?= base_url('javascript/sidebar.js?v=11') ?>"></script>
 
 </body>
 </html>

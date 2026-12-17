@@ -1,0 +1,368 @@
+/* JUDUL MONITORING */
+.monitoring-heading {
+    margin: 5px 0 22px;
+}
+
+.monitoring-heading h2 {
+    color: #172a43;
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.monitoring-heading p {
+    color: #7d8794;
+    font-size: 12px;
+}
+
+/* STATISTIK */
+.monitoring-statistics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+.monitoring-stat-card {
+    min-height: 83px;
+    background: #fff;
+    border: 1px solid #e8ebef;
+    border-radius: 9px;
+    padding: 14px 16px;
+}
+
+.stat-title {
+    font-size: 11px;
+    color: #758092;
+    margin-bottom: 7px;
+}
+
+.stat-number {
+    font-size: 25px;
+    font-weight: 800;
+    color: #26364a;
+}
+
+.stat-number.yellow {
+    color: #b18a27;
+}
+
+.stat-number.red {
+    color: #c64c4c;
+}
+
+.stat-number.green {
+    color: #32835a;
+}
+
+/* TABEL */
+.monitoring-table-card {
+    background: #fff;
+    border: 1px solid #e5e8ed;
+    border-radius: 9px;
+    padding: 0;
+    overflow: hidden;
+}
+
+.monitoring-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+    font-size: 11px;
+}
+
+.monitoring-table thead {
+    background: #f0f1fa;
+}
+
+.monitoring-table th {
+    padding: 13px 12px;
+    color: #26364a;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.monitoring-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #edf0f3;
+    color: #465367;
+    vertical-align: middle;
+}
+
+.monitoring-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.monitoring-table tbody tr:hover {
+    background: #fafbfd;
+}
+
+.monitoring-table td strong {
+    display: block;
+    color: #26364a;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.monitoring-table td small {
+    display: block;
+    margin-top: 4px;
+    color: #87909d;
+    font-size: 9px;
+}
+
+.kode-pinjam {
+    color: #344b69 !important;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-label {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-label.dipinjam {
+    color: #315c91;
+    background: #e6efff;
+}
+
+.status-label.terlambat {
+    color: #b43c3c;
+    background: #fde5e5;
+}
+
+.status-label.jatuh-tempo {
+    color: #9b741b;
+    background: #fff1cb;
+}
+
+.status-label.selesai {
+    color: #26764b;
+    background: #e0f4e8;
+}
+
+.empty-monitoring {
+    padding: 45px 15px !important;
+    text-align: center;
+    color: #87909d !important;
+}
+
+.empty-monitoring i {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.empty-monitoring p {
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1050px) {
+    .monitoring-statistics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .monitoring-statistics {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* TOMBOL DOWNLOAD LAPORAN */
+.monitoring-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.download-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.btn-pdf {
+    background: #dc4444;
+    color: white;
+}
+
+.btn-excel {
+    background: #198754;
+    color: white;
+}
+
+.btn-download:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+    .monitoring-heading {
+        align-items: flex-start;
+    }
+
+    .download-actions {
+        width: 100%;
+    }
+}
+
+
+/* =====================================
+   DOWNLOAD LAPORAN
+===================================== */
+
+.monitoring-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.download-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.btn-pdf {
+    background: #dc4444;
+    color: white;
+}
+
+.btn-excel {
+    background: #198754;
+    color: white;
+}
+
+.btn-download:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   STATUS RESERVASI
+===================================== */
+
+.status-label.menunggu {
+    background: #fff4d9;
+    color: #9a6a00;
+}
+
+.status-label.dikonfirmasi {
+    background: #e1f5e8;
+    color: #247344;
+}
+
+.status-label.ditolak {
+    background: #fde7e7;
+    color: #b52d2d;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .monitoring-heading {
+        align-items: flex-start;
+    }
+
+    .download-actions {
+        width: 100%;
+    }
+
+    .btn-download {
+        flex: 1;
+    }
+
+}
+
+
+/* =====================================
+   DATA JAMINAN
+===================================== */
+
+.jaminan-file {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #102b50;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.jaminan-file i {
+    color: #d5ad49;
+}
+
+.status-label.dipinjam {
+    background: #fff4d9;
+    color: #9a6a00;
+}
+
+.status-label.selesai {
+    background: #e1f5e8;
+    color: #247344;
+}
+
+
+/* =====================================
+   RESPONSIVE DOWNLOAD
+===================================== */
+
+@media (max-width: 700px) {
+    .monitoring-heading {
+        align-items: flex-start;
+    }
+
+    .download-actions {
+        width: 100%;
+    }
+
+    .btn-download {
+        flex: 1;
+    }
+}

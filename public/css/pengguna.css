@@ -1,0 +1,97 @@
+.pengguna-card {
+    margin-top: 25px;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.pengguna-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.pengguna-header h3 {
+    margin: 0 0 7px;
+    color: #102b50;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.pengguna-header p {
+    margin: 0;
+    color: #758092;
+    font-size: 13px;
+}
+
+.total-data {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 16px;
+    background: #f5f1e7;
+    color: #102b50;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.total-data i {
+    color: #c39a35;
+}
+
+.pengguna-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.pengguna-table thead {
+    background: #f5f7fa;
+}
+
+.pengguna-table th {
+    padding: 15px 13px;
+    text-align: left;
+    color: #102b50;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pengguna-table td {
+    padding: 15px 13px;
+    border-bottom: 1px solid #edf0f4;
+    color: #465367;
+    font-size: 13px;
+}
+
+.pengguna-table tbody tr:hover {
+    background: #fafbfd;
+}
+
+.pengguna-table td:first-child,
+.pengguna-table th:first-child {
+    text-align: center;
+    width: 55px;
+}
+
+.pengguna-table .empty-data {
+    padding: 35px 15px;
+    text-align: center;
+    color: #758092;
+}
+
+@media (max-width: 768px) {
+    .pengguna-card {
+        padding: 18px;
+    }
+
+    .pengguna-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+

@@ -58,10 +58,23 @@ class Login extends BaseController
             'role'        => $pengguna['role']
         ]);
 
-        // Mengarahkan admin ke dashboard
-        if ($pengguna['role'] === 'admin') {
-            return redirect()->to(base_url('dashboard/admin'));
-        }
+       // Mengarahkan pengguna sesuai peran akun
+            if ($pengguna['role'] === 'admin') {
+                return redirect()->to(base_url('dashboard/admin'));
+            }
+
+            if ($pengguna['role'] === 'petugas') {
+                return redirect()->to(base_url('dashboard/petugas'));
+            }
+
+            if ($pengguna['role'] === 'mahasiswa') {
+                return redirect()->to(base_url('dashboard/mahasiswa'));
+            }
+
+// Dashboard mahasiswa belum tersedia
+return redirect()->to(base_url('login'))
+    ->with('error', 'Login berhasil, tetapi dashboard mahasiswa belum tersedia.');
+
 
         // Dashboard mahasiswa dan petugas belum tersedia
         return redirect()->to(base_url('login'))
