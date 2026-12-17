@@ -1,0 +1,40 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: siput-app
+    restart: unless-stopped
+    ports:
+      - "${SIPUT_PORT}:80"
+    environment:
+      CI_ENVIRONMENT: production
+      app.baseURL: ${SIPUT_URL}
+      database.default.hostname: db
+      database.default.database: siput_pbw
+      database.default.username: siput_user
+      database.default.password: ${SIPUT_DB_PASSWORD}
+      database.default.DBDriver: MySQLi
+      database.default.port: 3306
+    depends_on:
+      - db
+    volumes:
+      - siput_writable:/var/www/html/writable
+
+  db:
+    build:
+      context: .
+      dockerfile: Dockerfile.db
+    container_name: siput-db
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${SIPUT_ROOT_PASSWORD}
+      MARIADB_DATABASE: siput_pbw
+      MARIADB_USER: siput_user
+      MARIADB_PASSWORD: ${SIPUT_DB_PASSWORD}
+    volumes:
+      - siput_data:/var/lib/mysql
+
+volumes:
+  siput_data:
+  siput_writable:

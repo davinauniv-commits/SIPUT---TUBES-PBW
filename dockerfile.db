@@ -1,0 +1,3 @@
+FROM mariadb:10.11
+
+COPY siput_pbw.sql /docker-entrypoint-initdb.d/01-siput.sql
